@@ -11,7 +11,7 @@ Estrutura de pastas:
   ~/cacaubot/imagens/dataset_padronizado/doente
   ~/cacaubot/imagens/dataset_padronizado/sadio
   ~/cacaubot/imagens/dataset_3d
-  ~/cacaubot/code/pipeline_original_v3
+  ~/cacaubot/code/final/pipeline_original_v3
 
 Bibliotecas Python necessárias:
   `opencv-python`
