@@ -22,3 +22,8 @@ Resultados Gerados
 - Relatório (`relatorio_metricas.csv`): Métricas detalhadas de área em pixels e percentual de severidade de cada amostra.
 
   
+<img width="1500" height="500" alt="DOENTE_imagem21" src="https://github.com/user-attachments/assets/95075e44-096b-4db9-8570-1d9ba60d517a" />
+<img width="1500" height="500" alt="SADIO_imagem5" src="https://github.com/user-attachments/assets/9156742d-c3e6-4963-8f77-f3696af6780c" />
+<img width="4956" height="1420" alt="DOENTE_3d_dataset_2" src="https://github.com/user-attachments/assets/7af70e10-fe16-4e45-8a19-c1306fab4c98" />
+<img width="5034" height="1418" alt="DOENTE_3d_dataset_5" src="https://github.com/user-attachments/assets/8af744c1-0263-4fab-9515-15d6ea0780ee" />
+
